@@ -1,4 +1,4 @@
-package javaexercises1;
+package loopStructures;
 import java.util.Scanner;
 
 public class whiles {

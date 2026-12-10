@@ -1,4 +1,4 @@
-package javaexercises2;
+package loopStructures;
 import java.util.Scanner;
 
 public class fibonacci {
@@ -8,7 +8,6 @@ public class fibonacci {
         System.out.print("Insert a number of thermes to stop the Fibonacci sequency: ");
         int stop = sc.nextInt();
 
-        int fibonacci = 1;
         
         int num1 = 1;
         int num2 = 2;

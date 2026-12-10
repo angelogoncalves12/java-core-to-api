@@ -1,4 +1,4 @@
-package javaexercises2;
+package loopStructures;
 import java.util.Scanner;
 
 public class factoring {
