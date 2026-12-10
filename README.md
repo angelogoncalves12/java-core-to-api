@@ -1,6 +1,3 @@
-Aqui está o `README.md` pronto para o repositório **`java-core-to-api`**, mapeado exatamente com as pastas da sua captura de tela e posicionado para destacar sua evolução até integração de APIs:
-
-```markdown
 # ☕ Java Core to API
 
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
